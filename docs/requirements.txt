@@ -249,7 +249,7 @@ referencing==0.36.2
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.3
+requests==2.32.4
     # via sphinx
 rpds-py==0.24.0
     # via
@@ -319,7 +319,7 @@ toolz==1.0.0
     #   dask
     #   distributed
     #   partd
-tornado==6.4.2
+tornado==6.5
     # via
     #   distributed
     #   jupyter-client
@@ -342,7 +342,7 @@ typing-extensions==4.13.2
     #   sqlalchemy
 tzdata==2025.2
     # via pandas
-urllib3==2.4.0
+urllib3==2.6.3
     # via
     #   botocore
     #   distributed
